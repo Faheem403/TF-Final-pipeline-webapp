@@ -2,7 +2,7 @@ provider "aws" {
   region = "ap-south-1"
 }
 resource "aws_instance" "linux_vm" {
-  ami             = "ami-083cf4acad89c8905"
+  ami             = "ami-083cf4acad89c8905" #ami id keeps changing
   instance_type   = "c7i.xlarge"
   key_name        = "DevOps"
   security_groups = ["sniffer-sg"]
