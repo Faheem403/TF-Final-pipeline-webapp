@@ -1,4 +1,4 @@
-#! /bin/bash
+#!/bin/bash
 # Install Jenkins
 sudo apt update
 sudo apt install fontconfig openjdk-21-jre -y
@@ -35,7 +35,7 @@ eksctl version
 # Install Docker
 # Add Docker's official GPG key:
 sudo apt update
-sudo apt install ca-certificates curl
+sudo apt install ca-certificates curl -y
 sudo install -m 0755 -d /etc/apt/keyrings
 sudo curl -fsSL https://download.docker.com/linux/ubuntu/gpg -o /etc/apt/keyrings/docker.asc
 sudo chmod a+r /etc/apt/keyrings/docker.asc
